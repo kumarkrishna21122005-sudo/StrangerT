@@ -1,0 +1,61 @@
+Step 1: 
+
+Install Git
+Go to: https://git-scm.com/download/win.
+​The download will start automatically; open the .exe file when it finishes.
+​
+Keep all default options, just keep clicking Next until Install → Finish.
+​Press Win + R, type cmd, press Enter.
+
+In the black window, type:
+ git --version   and press Enter.
+
+If you see something like git version 2.x.x, Git is installed correctly.
+
+Step 2: 
+
+Install Node.js (if not already)
+Go to https://nodejs.org/en/download  and download LTS for Windows.
+​
+Install it with default options.
+
+Open a new Command Prompt by pressing (windows+R)and run:
+
+ node -v
+
+ npm -v
+Both should show version numbers.
+
+
+Step 3:
+
+In VS Code, open the folder stangerThings-main and look at the top‑level files:
+
+Do you see files like
+
+index.html, style.css, script.js
+
+or a folder like vite-project inside
+
+and you would see any package.json at all (inside vite-project)!
+(copy the file address)
+
+If package.json is inside another folder, you must run npm install inside that folder, not in stangerThings-main.
+Example:
+
+If the structure is
+stangerThings-main / vite-project / package.json
+
+Step 4:
+
+Then in terminal you must do:
+
+1.(Your page location)cd C:\Users\lenovo\Desktop\stangerThings-main\vite-project
+
+2.npm install
+
+3.npm run dev 
+
+4.It redirect to another page with it IP (eg: Local:   http://localhost:5173/)
+
+5.Copy the IP http://localhost:5173/  and paste it in browser,There is it......!
